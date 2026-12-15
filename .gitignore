@@ -1,0 +1,10 @@
+# Maven build output
+lpk-5a-javafx/target/
+target/
+
+# Installers & local workspace files
+*.msi
+*.zip
+*.txt
+*.docx
+MODUL & LKP PEMROGRAMAN BASE PLATFORM-59-65.pdf
